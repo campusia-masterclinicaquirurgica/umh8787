@@ -47,8 +47,8 @@ authors:
   - family-names: "Febrero Sánchez"
     given-names: "Beatriz"
     orcid: "https://orcid.org/0000-0002-8806-2147"
-url: "https://campusia-masterclinicaquirurgica.github.io/8787/"
-repository-code: "https://github.com/campusia-masterclinicaquirurgica/8787"
+url: "https://campusia-masterclinicaquirurgica.github.io/umh8787/"
+repository-code: "https://github.com/campusia-masterclinicaquirurgica/umh8787"
 license: MIT
 version: "0.9.0"
 date-released: "2026-12-27"

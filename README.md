@@ -2,7 +2,7 @@
 
 App de aprendizaje para la asignatura 8787 (Neoplasias endocrinas y de la mama) del Máster Universitario en Investigación Clínica y Quirúrgica (UMH). Un solo `index.html`, en español, inglés y portugués, que funciona en el navegador sin cuenta y sin clave de IA.
 
-**Abrir la app:** https://campusia-masterclinicaquirurgica.github.io/8787/
+**Abrir la app:** https://campusia-masterclinicaquirurgica.github.io/umh8787/
 
 ## Qué contiene
 - **Ocho laboratorios** (predecir, experimentar, explicar y practicar): ACR TI-RADS, citología de Bethesda 2023, indicaciones de cirugía del hiperparatiroidismo primario (2022), síndromes MEN1, MEN2A, MEN2B y von Hippel-Lindau, grado OMS de los tumores neuroendocrinos, incidentaloma suprarrenal (ESE 2023) con lavado y cortisol tras dexametasona, BI-RADS y subtipos subrogados del cáncer de mama (St. Gallen 2013, con HER2-low).

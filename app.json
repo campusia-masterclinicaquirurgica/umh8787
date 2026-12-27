@@ -1,0 +1,112 @@
+{
+  "slug": "umh8787",
+  "name": "umh8787",
+  "tagline": "Neoplasias endocrinas y de la mama (UMH 8787)",
+  "description": "Ocho laboratorios sobre neoplasias endocrinas y de la mama (ACR TI-RADS, citología de Bethesda 2023, indicaciones quirúrgicas del hiperparatiroidismo primario, síndromes MEN y VHL, grado OMS de los tumores neuroendocrinos pancreáticos, incidentaloma suprarrenal según la ESE 2023, BI-RADS y subtipos subrogados del cáncer de mama), un espacio para preparar el foro y las tareas y un simulacro de test con la penalización de la guía, para la asignatura 8787 del Máster Universitario en Investigación Clínica y Quirúrgica (UMH).",
+  "eyebrow": "UMH 8787 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Del nódulo *al protocolo correcto*",
+  "lede": "Ocho laboratorios, el foro y las tareas, y un simulacro de test.",
+  "logo_icon": "target",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "casos.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh8787 · Endocrine and breast neoplasms"
+    },
+    "pt": {
+      "title": "umh8787 · Neoplasias endócrinas e da mama"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "Antonio F. Compañ Rosique",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-8166-396X"
+    },
+    {
+      "name": "María Nieves Díaz Fernández",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Carmen Zaragoza Zaragoza",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Asunción Candela Gomis",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-7493-5218"
+    },
+    {
+      "name": "Francisco Miguel Ivorra Muñoz",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Fermina Lorente Fernández",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana María Carrión Tomás",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Manuel Díez Miralles",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María del Pilar Cansado Martínez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)"
+    },
+    {
+      "name": "Ana Beatriz Sánchez Heras",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)"
+    },
+    {
+      "name": "Laia Bernet Vegué",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)"
+    },
+    {
+      "name": "Francesc Treserra Casas",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)"
+    },
+    {
+      "name": "Antonio Piñero Madrona",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)",
+      "orcid": "0000-0002-7718-8318"
+    },
+    {
+      "name": "Beatriz Febrero Sánchez",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8787)",
+      "orcid": "0000-0002-8806-2147"
+    }
+  ],
+  "version": "0.9.0"
+}
